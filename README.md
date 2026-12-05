@@ -19,7 +19,7 @@
   <a href="media/AI_Readiness_Demo.mp4"><img src="assets/demo.gif" alt="Name your groups, read the score, fix the biggest wins first" width="85%"></a>
 </p>
 
-**▶ Watch the full demo (1:23)** ([media/AI_Readiness_Demo.mp4](media/AI_Readiness_Demo.mp4)): import the notebook, name your groups, Run all, read the report.
+**▶ Watch the full demo (1:14)** ([media/AI_Readiness_Demo.mp4](media/AI_Readiness_Demo.mp4)): import the notebook, name your groups, Run all, read the report.
 
 ---
 
